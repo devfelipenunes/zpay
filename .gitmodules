@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:devfelipenunes/zolvency-frontend.git
+[submodule "sdk"]
+	path = sdk
+	url = git@github.com:devfelipenunes/zolvency-sdk.git
+[submodule "contracts"]
+	path = contracts
+	url = git@github.com:devfelipenunes/zolvency-contracts.git
