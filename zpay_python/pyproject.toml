@@ -1,0 +1,15 @@
+[project]
+name = "zpay"
+version = "0.1.0"
+description = "Zolvency Agent Kit and MCP Server for Python"
+authors = [
+    {name = "Felipe Nunes Oliveira", email = "dev@felipenunes.com"},
+]
+dependencies = [
+    "stellar-sdk>=9.0.0",
+    "mcp>=1.0.0",
+]
+requires-python = ">=3.9"
+
+[project.scripts]
+zpay-mcp = "zpay.mcp_server:main"
