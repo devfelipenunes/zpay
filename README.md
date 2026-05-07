@@ -4,7 +4,8 @@ Main repository for the Zolvency project.
 
 ## Structure
 - `frontend/`: Frontend application (Submodule)
-- `sdk/`: Zolvency SDK (Submodule)
+- `soulid/`: SoulID SDK (TypeScript, Submodule)
+- `mandate/`: Mandate stack (Python)
 - `contracts/`: Smart Contracts (Submodule)
 
 ## How to Clone
